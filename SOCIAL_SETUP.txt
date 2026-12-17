@@ -1,0 +1,5 @@
+MES V9.1 | Social links
+Edit public/social-links.js with official PUBLIC profile URLs only.
+Do not include login names, passwords, tokens, or recovery codes.
+Empty links display a clear notice and offer the contact page.
+Before public deployment, obtain permission for reference portraits and PDF, or remove them from public/.
