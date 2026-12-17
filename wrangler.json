@@ -1,0 +1,19 @@
+{
+  "name": "throbbing-meadow-0734",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "masterexstudio.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.masterexstudio.com",
+      "custom_domain": true
+    }
+  ]
+}
